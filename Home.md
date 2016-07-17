@@ -1,6 +1,7 @@
 # Welcome to the ICTecnology wiki!
 
 ## Notice
+ 3. Create LigniteOre and TetrahedriteOre (ICTech Hardcore)
 <P>
  2. Now Create ICTechnology Hardcore(GregTech)Version (2016/7/17)
 <P>
