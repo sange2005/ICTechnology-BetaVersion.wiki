@@ -2,6 +2,8 @@
 
 ## Notice
 <P>
+ • Now Create ICTechnology Hardcore(GregTech)Version
+<P>
  • Create ICTecnology Wiki!(2016/7/17)
 <P>
 
