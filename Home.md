@@ -1,5 +1,7 @@
 # Welcome to the ICTecnology wiki!
 
+タグを<span style="color:red">直接記述</span>することで<span style="color:blue">色</span>を変えます。
+
 ## Notice
 <P>
  • Create ICTecnology Wiki!(2016/7/17)
