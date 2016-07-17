@@ -2,9 +2,9 @@
 
 ## Notice
 <P>
- • Now Create ICTechnology Hardcore(GregTech)Version
+ 2. Now Create ICTechnology Hardcore(GregTech)Version (2016/7/17)
 <P>
- • Create ICTecnology Wiki!(2016/7/17)
+ 1. Create ICTecnology Wiki! (2016/7/17)
 <P>
 
 ## Links
