@@ -1,4 +1,4 @@
-package net.minecraft.src;
+`package net.minecraft.src;
  
 public class mod_hoge extends BaseMod{
  
@@ -57,4 +57,4 @@ public class mod_hoge extends BaseMod{
     {
             return "1.0.0";
     }
-}
+}`
