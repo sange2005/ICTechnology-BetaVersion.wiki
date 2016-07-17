@@ -1,6 +1,10 @@
 # Welcome to the ICTecnology wiki!
 
-## Wiki Terminal
+## Notice
+<P>
+ • Create ICTecnology Wiki!(2016/7/17)
+<P>
+## Links
 <P>
  • [Minecraft Forge](http://files.minecraftforge.net/)
 <P>
